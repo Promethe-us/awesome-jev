@@ -114,6 +114,7 @@
 | [nokia-applied-research/AnyJev](https://github.com/nokia-applied-research/AnyJev) | — | Apache-2.0：把开放 LLM 的输出变成可阈值化的类型化决策；支持 vLLM 与小样本闭式 head。README 的准确率、ECE 与可自动化覆盖率均是限定 BANKING77 条件下的作者结果（09-27 收录） |
 | [SamratDuttaOfficial/WaterSheep](https://github.com/SamratDuttaOfficial/WaterSheep) | — | Apache-2.0 开源权重模型，基于 ModernBERT-base 微调：支持 noul / choice / score 以及多标签问题，每个选项都给出概率；本地 `/v1/systemone` 服务可直接用 TypeSafe 官方 Python SDK 调用，另有可在浏览器中运行的 ONNX 版本。仅支持英文；README 中的准确率与 ECE 为作者自测结果（10-04 收录） |
 | [zime-ai/dwight-4b](https://huggingface.co/zime-ai/dwight-4b) | — | Zime AI 发布的 Apache-2.0 开源权重模型，基于 Qwen3-4B-Instruct-2507 微调，面向销售通话转录：yes/no、choice 或 0-10 score 问题只输出一个选项 token，并给出每个选项的概率；另有模式输出带原文引用的 JSON 洞察。可用 vLLM 自托管，社区提供 GGUF 版本。仅支持英文 B2B 通话；模型卡中与 Jev 1.13 的对比为作者自测结果（10-15 收录） |
+| [mertkayacs/jevalt](https://github.com/mertkayacs/jevalt) | 40 | Apache-2.0 开源权重的 4B 决策模型，分英语 Deem-4B、土耳其语 Karar-4B、德语 Wähler-4B 三个版本，均从 Intern-Decision-4B 微调：一次前向给出每个选项的概率，`jevalt serve` 提供兼容的 `/v1/systemone` 接口，Q4_K_M 量化版在 CPU 上约占 3 GB 内存，`abstain: true` 可返回 `unknown`；独立项目，数据为作者自测；星数为 12-20 快照 |
 
 ## 我想做评测、工具审查或论文辅助
 
