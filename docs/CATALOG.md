@@ -133,6 +133,7 @@
 | [sumleo/RLCDAlignBench](https://github.com/sumleo/RLCDAlignBench) | — | Jev 对齐失效检测研究：十类失效、44 个基准、五个小型目标模型；[数据集](https://huggingface.co/datasets/sumleo/RLCDAlignBench)需申请访问，标签主要来自基准自带评判器；见[论文](https://arxiv.org/abs/2609.29429) |
 | [get-convex/convex-evals](https://github.com/get-convex/convex-evals) | — | Convex 编码知识的**独立决策基准**，108 道选择题、三种选项排列；Jev 通过 OpenRouter 的 `/api/alpha/decisions` 调用，保存概率、置信度与提供商成本；不等于整个编码评测框架使用 Jev |
 | [jev-ids/jev-ids](https://github.com/jev-ids/jev-ids) | — | MIT 的入侵检测研究原型，公开 NSL-KDD 2,000 flow、三随机种子、Jev / Gemini / Random Forest / Isolation Forest 的代码与原始结果。作者报告 Jev 在 k=1 时 F1 低于 Gemini、zero-day recall 更高；只适用于该数据集与异步侧路，不能当作生产入侵防护结论（09-27 收录） |
+| [mertkayacs/jevoss](https://github.com/mertkayacs/jevoss) | 6 | Apache-2.0 评测工具包，核心只用 Python 标准库：对任何 `/v1/systemone` 服务在 16 个测试集上评估准确率与校准，运行打乱选项、植入指令、无关长文本等 5 种探针，用自己的标注数据拟合温度与保形答案集，并用配对 bootstrap 比较两次运行；作者同时维护 JevAlt；星数为 12-20 快照 |
 
 这些是工具或实验仓库，**不是 Jev 的学术论文**。方法和局限见 [RESEARCH.md](RESEARCH.md)。
 
